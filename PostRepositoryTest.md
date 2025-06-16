@@ -56,3 +56,12 @@ public class PostRepositoryTest {
 
 별다른 설정 없이 `@SpringBootTest`를 사용할 경우 **H2 데이터베이스**를 자동으로 실행해준다.  
 이 테스트 역시 실패할 경우 H2가 자동으로 실행된다.  
+
+### postsRepository.save  
+
+- 테이블 `posts`에 `insert`/`update` 쿼리를 실행함  
+- `id`값이 있다면 `update`가, 없다면 `insert` 쿼리가 실행됨  
+
+### postsRepository.findAll  
+
+- 테이블 `posts`에 있는 모든 데이터를 조회해오는 메소드
