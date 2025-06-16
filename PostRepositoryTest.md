@@ -25,6 +25,7 @@ public class PostRepositoryTest {
     }
 
     @Test
+    @DisplayName("게시글 저장 불러오기")
     public void 게시글저장_불러오기() {
         // given
         String title = "테스트 게시글";
